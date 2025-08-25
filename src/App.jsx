@@ -22,7 +22,7 @@ function App() {
   
   return (
     <>
-    <Router basename="/E-Commerce">
+    <Router basename="/E-commerce-frontend">
       <Routes>
         <Route path="/" element={<HomePage />}>
           <Route index element={<AboutUs />} />
